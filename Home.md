@@ -1,5 +1,5 @@
 # Welcome to the Chess Tactics Thrill wiki!
-***
+
 ## App Store:
 
 https://itunes.apple.com/us/app/chess-tactics-thrill/id1448816472?mt=8&app=itunes&ign-mpt=uo%3D4
