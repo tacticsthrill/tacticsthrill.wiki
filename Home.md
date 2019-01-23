@@ -1,11 +1,17 @@
-Welcome to the Chess Tactics Thrill wiki!
+# Welcome to the Chess Tactics Thrill wiki!
 ***
-App Store:
+## App Store:
+
 https://itunes.apple.com/us/app/chess-tactics-thrill/id1448816472?mt=8&app=itunes&ign-mpt=uo%3D4
 
-Google Play:
+## Google Play:
+
 https://play.google.com/store/apps/details?id=com.TacticsThrill&hl=en
+
+## Contact:
 
 To provide feedback for this application send an email to tacticsthrill@gmail.com
 
-You can also log issues or bugs above in Issues.
+## Bugs and Issues:
+
+You can also log issues or bugs above in Issues. We will try to fix them as fast as possible.
